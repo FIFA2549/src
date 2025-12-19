@@ -2,7 +2,7 @@ package String;
 
 import java.util.Scanner;
 
-class LongestCount {
+public class LongestCount {
     public static void main(String[] args) {
          Scanner sc = new Scanner(System.in);
          int max = Integer.MIN_VALUE;
@@ -24,6 +24,7 @@ class LongestCount {
         }
          System.out.println(max);
          System.out.print(count);
+         sc.close();
     }
     
 }
