@@ -28,6 +28,7 @@ public class slot_reservation {
         for(int i = 0; i<N;i++){
             System.out.print(Arr2[i]+" ");
         }
+        sc.close();
     }
     
 }

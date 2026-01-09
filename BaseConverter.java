@@ -16,5 +16,6 @@ public class BaseConverter {
             }
             System.out.print(ans);
         }
+        sc.close();
     }
 }
