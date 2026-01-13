@@ -1,0 +1,24 @@
+import java.io.*;
+
+// Main class
+public class GFG {
+
+    // Declaring ANSI_RESET so that we can reset the color
+    public static final String ANSI_RESET = "\u001B[0m";
+
+    // Declaring the color
+    // Custom declaration
+    public static final String ANSI_YELLOW = "\u001B[33m";
+    public static final String ANSI_RED = "\u001B[31m";
+
+    // Main driver method
+    public static void main(String[] args)
+    {
+        // Printing the text on console prior adding
+        // the desired color
+        System.out.println(ANSI_RED + "Hello World"+ ANSI_RESET);
+        System.out.println(ANSI_YELLOW
+                           + "This text is yellow"
+                           + ANSI_RESET);
+    }
+}
