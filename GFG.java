@@ -18,7 +18,7 @@ public class GFG {
         // the desired color
         System.out.println(ANSI_RED + "Hello World"+ ANSI_RESET);
         System.out.println(ANSI_YELLOW
-                           + "This text is yellow"
+                           + "This  is yellow"
                            + ANSI_RESET);
     }
 }

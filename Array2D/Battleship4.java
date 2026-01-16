@@ -75,5 +75,6 @@ public class Battleship4 {
         else{
             System.out.println("battleship -1");
         }
+        sc.close();
     }
 }

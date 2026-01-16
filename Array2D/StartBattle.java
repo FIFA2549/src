@@ -59,5 +59,6 @@ public class StartBattle {
         //     }
         //     System.out.println();
         // }
+        sc.close();
     }
 }

@@ -23,5 +23,6 @@ public class ShotCheck {
         }
         System.out.println(correct);
         System.out.print(mistake); 
+        sc.close();
     }
 }
