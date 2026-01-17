@@ -18,7 +18,8 @@ public class Busstop {
     //structure of a method
     /*
     keyword static(optional) return type name(arguement/parameter)
-    keyword -> public default private    
+    keyword -> public default private
+    void -> no return value
     */
     void getStopInfo(int stationNumber){
         stationNumber -= 1;
