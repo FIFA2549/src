@@ -7,13 +7,12 @@ public class Busstop {
     String[] nameStation;
     int[] distanceStation;
     /*
-    name_station
-    nameStation */
+    name_station python -> snake_case (naming convention)
+    nameStation java */
     //constructor
     public Busstop(String[] nameStrings, int[] distanceStation){
         this.nameStation = nameStrings; //this is call itself
         this.distanceStation = distanceStation;
-        //nameStrings[] = " "
         distanceStation[0] = 0;
     }
     //structure of a method
@@ -77,3 +76,15 @@ public class Busstop {
         scan.close();
     }
 }
+/*
+vocab      |     what i think it means  | what it actually means
+inadequate     to increase                 not suitable -> ไม่เหมาะสม อินแอดเดเควต
+this method of thinking is quite inadequate for your level
+read + listen
+documentary
+podcast
+game streaming
+board game
+indicates in-di-cate | รวม | การบ่งชี้, บ่งบอกให้เห็น
+which indicates that the method should not return a value.
+*/
