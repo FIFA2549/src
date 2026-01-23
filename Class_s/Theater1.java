@@ -29,7 +29,7 @@ class Theater {
      }
 
      void setBasePrice (int price){
-        if(price <= 0){
+        if(price <=  0){
             System.out.println("invalid price");
         }
         else{
