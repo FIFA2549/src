@@ -1,6 +1,9 @@
+package Class_s;
 
 
 import java.util.Scanner;
+
+import House;
 
 class House {
     // infiled
