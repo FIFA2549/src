@@ -15,7 +15,7 @@ class Blade {
         this.angle = angle;
         this.hp = hp;
         valid = true;
-        if (this.size >= 16 && this.size <= 24 && this.size != 21) {
+        if (this.size >= 16 && this.size <= 24 && this.size%2 == 0) {
 
         } else {
             System.out.println("invalid size");
