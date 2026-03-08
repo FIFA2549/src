@@ -80,9 +80,11 @@ class Saving extends Account {
 
     @Override
     void printInfo() {
-        if (active)
-            System.out.println(name + ", " + code + ", " + String.format("%.1f", balance) + ", active");
-        else
+        if (active) {
+            String text = String.format("%s %s %1.f active", name, code, balance);
+            System.out.println(text);
+            // System.out.printf("%s %s %1.f active\n",name,code,balance);
+        } else
             System.out.println(name + ", " + code + ", " + String.format("%.1f", balance) + ", inactive");
 
         if (promptPay) {
